@@ -392,21 +392,50 @@ function initChatbot() {
     const chatbotSend = document.getElementById('chatbotSend');
     const chatbotMessages = document.getElementById('chatbotMessages');
 
-    // Toggle chatbot
+    /// Toggle chatbot
     if (chatbotButton) {
+
+        const voiceButton = document.querySelector('.voice-agent-button');
+
         chatbotButton.addEventListener('click', () => {
+
             chatbotContainer.classList.toggle('active');
+
             if (chatbotContainer.classList.contains('active')) {
+
                 chatbotInput.focus();
+
+                if (voiceButton) {
+                    voiceButton.style.display = "none";
+                }
+
+            } else {
+
+                if (voiceButton) {
+                    voiceButton.style.display = "flex";
+                }
+
             }
+
         });
     }
 
     // Close chatbot
+    // Close chatbot
     if (chatbotClose) {
+
+        const voiceButton = document.querySelector('.voice-agent-button');
+
         chatbotClose.addEventListener('click', () => {
+
             chatbotContainer.classList.remove('active');
+
+            if (voiceButton) {
+                voiceButton.style.display = "flex";
+            }
+
         });
+
     }
 
     // Send message

@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IMPRINTS - The Design Studio | Premium Interior Design</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -194,109 +195,63 @@
         </div>
     </section>
 
-    <!-- Contact Section -->
     <section class="contact" id="contact">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <div class="title-underline"></div>
-                <p class="section-description">Let's Create Something Beautiful Together</p>
-            </div>
-            <div class="contact-wrapper">
-                <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <i class="fas fa-building"></i>
-                        <div>
-                            <h4>IMPRINTS - The Design Studio</h4>
-                            <p>Your Trusted Interior Design Partner</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+91-XXXXXXXXXX</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <div>
-                            <h4>Email</h4>
-                            <p>info@imprintsdesign.com</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <div>
-                            <h4>Address</h4>
-                            <p>[Your Business Address]<br>City, State - PIN Code</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-clock"></i>
-                        <div>
-                            <h4>Working Hours</h4>
-                            <p>Mon - Sat: 10:00 AM - 7:00 PM<br>Sunday: By Appointment</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-container">
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" name="phone" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="service">Service Interested In</label>
-                            <select id="service" name="service" required>
-                                <option value="">Select a Service</option>
-                                <option value="Living Room Design">Living Room Design</option>
-                                <option value="Bedroom Design">Bedroom Design</option>
-                                <option value="Modular Kitchen">Modular Kitchen</option>
-                                <option value="Office Interiors">Office Interiors</option>
-                                <option value="False Ceiling">False Ceiling</option>
-                                <option value="Full Home Interior">Full Home Interior</option>
-                                <option value="Consultation">Free Consultation</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Your Message</label>
-                            <textarea id="message" name="message" rows="4" required></textarea>
-                        </div>
-                        <button type="submit" class="submit-button">
-                            Send Message
-                            <i class="fas fa-paper-plane"></i>
-                        </button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Location Section -->
-    <section class="location">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Visit Our Studio</h2>
-                <div class="title-underline"></div>
+
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <div class="title-line"></div>
             </div>
-            <div class="map-container">
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.3876534806824!2d78.4867!3d17.3850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTfCsDIzJzA2LjAiTiA3OMKwMjknMTIuMSJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
-                    allowfullscreen=""
-                    loading="lazy">
-                </iframe>
+
+            <div class="contact-wrapper">
+
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+
+                    <form id="register-form">
+
+                        <label for="name">Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                        >
+
+                        <label for="phone">Phone Number</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                        <button type="submit" class="submit-button">
+                            Submit
+                        </button>
+
+                    </form>
+
+                    <script type="module" src="contact.js"></script>
+
+                </div>
+
+                <!-- Google Map -->
+                <div class="map-container">
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.8593880172207!2d78.4432033741071!3d17.418534401909127!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb970018024a7b%3A0x94e7b853ac4429c4!2sIMPRINTS%20The%20Design%20Studio!5e0!3m2!1sen!2sin!4v1786106772594!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen=""
+                        loading="lazy">
+                    </iframe>
+
+                </div>
+
             </div>
+
         </div>
+
     </section>
 
     <!-- Footer -->
@@ -334,7 +289,7 @@
                 <div class="footer-section">
                     <h4>Connect With Us</h4>
                     <div class="social-links">
-                        <a href="https://instagram.com" target="_blank" class="social-link">
+                        <a href="https://www.instagram.com/simplifyx_ai/" target="_blank" class="social-link">
                             <i class="fab fa-instagram"></i>
                         </a>
                         <a href="https://facebook.com" target="_blank" class="social-link">
@@ -354,9 +309,23 @@
             </div>
         </div>
     </footer>
+    
+    <!-- Voice Agent Button
+    <a href="https://elevenlabs.io/app/talk-to?agent_id=agent_9801kz8cz4wbes1bkzm2197bn8bg&branch_id=agtbrch_1001kz8cz6gkfvht07dd82fe6g5a" class="voice-agent-button" target="_blank" title="Talk to AI Assistant"><i class="fas fa-phone-alt"></i></a>
+ -->
 
+    <elevenlabs-convai
+    agent-id="agent_9801kz8cz4wbes1bkzm2197bn8bg">
+    </elevenlabs-convai>
+
+    <script
+        src="https://unpkg.com/@elevenlabs/convai-widget-embed"
+        async
+        type="text/javascript">
+    </script>
+    
     <!-- WhatsApp Button -->
-    <a href="https://wa.me/91XXXXXXXXXX?text=Hello%20IMPRINTS%20-%20I'm%20interested%20in%20interior%20design%20services."
+    <a href="https://wa.me/918088993323?text=Hello%20IMPRINTS%20-%20I'm%20interested%20in%20interior%20design%20services."
        class="whatsapp-button"
        target="_blank"
        title="Chat on WhatsApp">
